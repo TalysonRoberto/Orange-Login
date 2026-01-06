@@ -1,0 +1,47 @@
+body{
+    margin: 0px;
+}
+
+label{
+    font-weight: bold;
+}
+
+h3{
+    display: flex;
+    gap: 10px;
+}
+
+.orange {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background-color: rgb(241, 148, 27);
+    position: relative;
+    display: inline-block; 
+    box-shadow: inset -3px -3px 6px rgba(0,0,0,0.2);
+}
+
+
+.orange::before {
+    content: '';
+    position: absolute;
+    top: -3px;
+    left: 50%;
+    width: 2px;
+    height: 6px;
+    background-color: #5d3a1a;
+    transform: translateX(-50%);
+    border-radius: 1px;
+}
+
+.orange::after {
+    content: '';
+    position: absolute;
+    top: -4px;
+    left: 55%;
+    width: 10px;
+    height: 6px;
+    background-color: #2d8a2d;
+    border-radius: 50% 0 50% 0;
+    transform: rotate(20deg);
+}
